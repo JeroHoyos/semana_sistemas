@@ -3513,21 +3513,6 @@ button.bracket__side:hover { background: #e4effa; }
   text-shadow: 0 1px 8px rgba(0, 0, 0, .35);
 }
 
-/* What a page that needs a session shows without one (showLoginGate in src/scripts/auth.ts) */
-.login-gate {
-  width: min(520px, 100% - 32px);
-  margin: 40px auto 56px;
-  padding: 30px 32px 34px;
-  background: #fff;
-  border-radius: 30px;
-  box-shadow: 0 24px 50px -26px rgba(10, 44, 82, .5);
-  text-align: center;
-}
-.login-gate__title { margin: 0; font-family: var(--font-title); font-size: 24px; font-weight: 400; line-height: 1.2; color: var(--color-navy); }
-.login-gate__text { margin: 12px 0 18px; line-height: 1.6; color: var(--color-ink-soft); }
-.login-gate__actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
-.login-gate__actions .hero__button { width: auto; flex: 1 1 170px; }
-
 /* Main 2-column layout */
 .scare-meter-main {
   padding: 40px 0 48px;

@@ -37,25 +37,15 @@ import '@/styles/global.css';
       <p class="scare-meter-hero__intro">
         Aquí no hay puestos, hay sustos. Quien va de líder deja el tanque lleno hasta arriba y, a medida que bajas en la tabla, el nivel desciende. Toca a una persona para ver sus puntos en el tanque, o el botón del carnet para ver su carnet.
       </p>
-      <a class="game-link" href="#juego-semana" data-needs-login hidden>
+      <a class="game-link" href="#juego-semana">
         <span class="game-link__arrow" aria-hidden="true">▶</span>
         Conoce el juego de la semana
       </a>
     </div>
   </header>
 
-  <!-- Without a session the page only shows this gate: src/scripts/auth.ts swaps it for what has data-needs-login -->
-  <section class="login-gate" id="login-gate" hidden>
-    <h2 class="login-gate__title">Solo para asustadores con carnet</h2>
-    <p class="login-gate__text">Inicia sesión o crea tu carnet con tu correo UNAL para entrar al Sustómetro.</p>
-    <div class="login-gate__actions">
-      <button class="hero__button auth-form__submit" id="gate-login" type="button">Iniciar sesión</button>
-      <button class="hero__button auth-form__submit" id="gate-signup" type="button">Crear carnet</button>
-    </div>
-  </section>
-
   <!-- MAIN BODY, 2 COLUMNS -->
-  <main class="scare-meter-main" data-needs-login hidden>
+  <main class="scare-meter-main">
     <div class="page-width scare-meter-layout">
 
       <!-- LEFT COLUMN: THE SCARE TANK -->
@@ -459,7 +449,7 @@ import '@/styles/global.css';
   <!-- FOOTER -->
   <footer class="site-footer">
     <!-- CODES: redeemed for ID card titles (src/scripts/codes.ts) -->
-    <div class="codes" id="codigos" data-needs-login hidden>
+    <div class="codes" id="codigos">
       <p class="section-title__eyebrow">Easter eggs y premios</p>
       <h2 class="codes__title">¿Tienes un código?</h2>
       <p class="codes__intro">Cada vez que ganes un código (por encontrar un easter egg, por una competencia…) escríbelo aquí para desbloquear un título nuevo. Luego lo eliges en <strong>Editar carnet</strong>.</p>
@@ -518,7 +508,7 @@ import '@/styles/global.css';
 
       <!-- View when NOT logged in -->
       <div id="auth-form-view">
-        <div class="schedule__days auth-modal__tabs">
+        <div class="schedule__days auth-modal__tabs" hidden>
           <button class="day" id="tab-login" type="button" aria-pressed="true">
             <strong>Ingresar</strong>
           </button>

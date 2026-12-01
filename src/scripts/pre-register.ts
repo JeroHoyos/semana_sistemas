@@ -90,7 +90,7 @@ import { supabaseClient, translateError } from '@/lib/supabase';
     }
 
     // Logged out: send them to create/log into their carnet, then come back
-    if (!sessionUser) {
+    if (!sessionUser && REGISTRATION_OPEN.includes(activityId)) {
       body.innerHTML = `
         ${capacityBar()}
         <p class="registration__text">Inicia sesión con tu carnet para inscribirte a esta conferencia.</p>
