@@ -37,17 +37,7 @@ import '@/styles/global.css';
     </div>
   </header>
 
-  <!-- Without a session the page only shows this gate: src/scripts/auth.ts swaps it for what has data-needs-login -->
-  <section class="login-gate" id="login-gate" hidden>
-    <h2 class="login-gate__title">Solo para asustadores con carnet</h2>
-    <p class="login-gate__text">Inicia sesión o crea tu carnet con tu correo UNAL para inscribirte a las competencias.</p>
-    <div class="login-gate__actions">
-      <button class="hero__button auth-form__submit" id="gate-login" type="button">Iniciar sesión</button>
-      <button class="hero__button auth-form__submit" id="gate-signup" type="button">Crear carnet</button>
-    </div>
-  </section>
-
-  <main class="event page-width" data-needs-login hidden>
+  <main class="event page-width">
     <article class="event__card">
       <!-- One tab per competition, grouped by day (registrations.js fills it) -->
       <div class="registration__tabs" id="registration-tabs"></div>
@@ -151,7 +141,7 @@ import '@/styles/global.css';
 
       <!-- View when NOT logged in -->
       <div id="auth-form-view">
-        <div class="schedule__days auth-modal__tabs">
+        <div class="schedule__days auth-modal__tabs" hidden>
           <button class="day" id="tab-login" type="button" aria-pressed="true">
             <strong>Ingresar</strong>
           </button>
